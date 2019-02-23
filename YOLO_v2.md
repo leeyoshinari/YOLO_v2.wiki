@@ -80,3 +80,4 @@
 
 &emsp;&emsp;最后，放一个效果图<br>
 ![](https://github.com/leeyoshinari/YOLO_v2/blob/master/test/yolo%20v2%20demo.gif)
+
